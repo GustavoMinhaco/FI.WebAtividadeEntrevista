@@ -1,0 +1,32 @@
+﻿body {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+/* Set padding to keep content from hitting the edges */
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#gridBeneficiarios .jtable-data-row td {
+    vertical-align: middle;
+}
+
+#gridBeneficiarios .jtable-data-row td:last-child {
+    white-space: nowrap;
+}
+
+#modalBeneficiarios .modal-body {
+    overflow-x: hidden;
+}
+
+#gridBeneficiarios .jtable-data-row td:last-child {
+    white-space: nowrap;
+    width: 1%;
+}
+
+#modalBeneficiarios .modal-dialog {
+    width: 1200px !important;
+    max-width: 1200px !important;
+}
